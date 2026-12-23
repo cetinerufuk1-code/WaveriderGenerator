@@ -36,4 +36,7 @@ To validate the results, a simple parabolic leading edge geometry was used and t
 5) Run the streamline_tracer_v7.m. It will create a waverider shape and plot the results.
 6) Check and see if there are any warnings. Not all leading-edge geometries will produce a valid waverider (avoid sharp transitions, that would result in discontinuities).
 
+## Citations
+Leading-Edge Cone Method for Waverider Design Zhihao Li, Chongwen Jiang, Shuyao Hu, Chun-Hian Lee, and Siyuan Pi AIAA Journal 2023 61:6, 2331-2346 
+
 
